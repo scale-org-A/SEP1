@@ -1,0 +1,67 @@
+.big-button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 3 3 3;
+}
+
+.page-title {
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-padding: 2 2 2 2;
+}
+
+.search-button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 10 10 10;
+}
+
+.add-button, .submit-button, .save-button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 10 10 10;
+    -fx-background-color: #4CAF50;
+    -fx-border-color: #388E3C;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+}
+
+.refresh-button, .export-button, .modify-button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 10 10 10;
+    -fx-background-color: #2196F3;
+    -fx-border-color: #1976D2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+}
+
+.delete-button {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 10 10 10;
+    -fx-background-color: #f44336;
+    -fx-border-color: #d32f2f;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-text-fill: white;
+}
+
+.error-message {
+    -fx-fill: red;
+}
+
+.label {
+    -fx-font-weight: bold;
+}
+
+.border-pane {
+    -fx-border-color: black;
+    -fx-border-width: 2;
+}
+
